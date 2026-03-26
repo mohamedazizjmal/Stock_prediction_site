@@ -123,6 +123,12 @@ pytest -q
 - Explainability dashboard with feature contribution comparisons.
 - Persistent experiment tracking (MLflow or equivalent).
 
+##  Demo video
+
+https://github.com/user-attachments/assets/ecd0a015-fce7-4e59-acde-01af4cfef903
+
+
+
 ## License
 
 MIT License. See LICENSE.
