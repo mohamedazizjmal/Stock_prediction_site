@@ -4,13 +4,13 @@ from src.utils import POPULAR_TICKERS, TICKER_DISPLAY_NAMES
 
 
 def render_sidebar() -> dict:
-    """Render the ORACLE-styled sidebar."""
+    """Render the TradeNova-styled sidebar."""
 
     # --- Brand header ---
     st.sidebar.markdown("""
     <div style="text-align:center; padding: 0.5rem 0 1rem 0;">
         <div style="font-family: 'Syne', sans-serif; font-size: 1.3rem; font-weight: 800;
-             color: #e8edf5; letter-spacing: -0.02em;">ORACLE</div>
+               color: #e8edf5; letter-spacing: -0.02em;">TradeNova</div>
         <div style="font-size: 9px; color: #4a5568;
              text-transform: uppercase; letter-spacing: 0.15em; margin-top: 4px;">
              // AI Stock Intelligence</div>

@@ -3,7 +3,7 @@ from textwrap import dedent
 from datetime import datetime
 
 st.set_page_config(
-    page_title="ORACLE — AI Stock Intelligence",
+    page_title="TradeNova — AI Stock Intelligence",
     page_icon="◉",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -698,7 +698,7 @@ def render_hero():
     </div>
 
     <div class="oracle-nav fade-in">
-        <div class="oracle-logo"><span class="oracle-dot"></span> ORACLE</div>
+        <div class="oracle-logo"><span class="oracle-dot"></span> TradeNova</div>
         <div class="oracle-nav-ticker">
             <div class="oracle-nav-track">
                 <span class="oracle-nav-item"><strong>AAPL</strong><span class="up">+2.14%</span></span>
@@ -726,7 +726,7 @@ def render_hero():
         <div class="hero-chip">AI-Powered Market Intelligence</div>
         <h1 class="hero-title">Predict <em>Tomorrow's</em><br>Markets Today</h1>
         <p class="hero-subtitle">
-            ORACLE combines feature engineering, robust regressors, and deep sequence learning
+            TradeNova combines feature engineering, robust regressors, and deep sequence learning
             to generate clear next-trading-day forecasts with transparent model comparison.
         </p>
         <div class="hero-stats">
